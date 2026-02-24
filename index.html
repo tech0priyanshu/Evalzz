@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compound - AI-Powered eCommerce Analytics Platform</title>
+  <meta name="description" content="Unlock hidden profits with Compound's AI-first analytics. Real-time margin tracking, predictive customer scoring, and dynamic pricing strategies proven to boost eCommerce revenue by 22%. GDPR-compliant & Shopify-ready." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <rect width="28" height="28" rx="6" fill="url(#logo-grad)"/>
+          <path d="M8 14L12 10L16 14L12 18Z" fill="white" opacity="0.9"/>
+          <path d="M12 10L20 10L16 14Z" fill="white" opacity="0.7"/>
+          <path d="M16 14L20 18L12 18Z" fill="white" opacity="0.5"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="28" y2="28">
+              <stop stop-color="#a855f7"/>
+              <stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>Compound</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#use-cases" class="nav-link">Use cases</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#faq" class="nav-link">FAQs</a>
+      </div>
+      <a href="#pricing" class="nav-cta">Get started</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-effects">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-line">Compound is the</span>
+          <span class="hero-title-gradient">AI-powered analytics</span>
+          <span class="hero-title-line">for eCommerce</span>
+        </h1>
+        <p class="hero-subtitle">Compound identifies hidden revenue opportunities in your customer data – from abandoned carts to VIP buyers.</p>
+        <div class="hero-buttons">
+          <a href="#pricing" class="btn btn-primary">
+            <span>Get started</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#pricing" class="btn btn-secondary">See Pricing</a>
+        </div>
+      </div>
+
+      <!-- Hero Dashboard Preview -->
+      <div class="hero-dashboard">
+        <div class="dashboard-tabs">
+          <button class="dashboard-tab active" data-tab="sales">Sales</button>
+          <button class="dashboard-tab" data-tab="churn">Churn</button>
+          <button class="dashboard-tab" data-tab="views">Views</button>
+        </div>
+        <div class="dashboard-chart" id="dashboardChart">
+          <div class="chart-header">
+            <div class="chart-value">$128,430</div>
+            <div class="chart-change positive">+22.4%</div>
+          </div>
+          <div class="chart-graph">
+            <svg viewBox="0 0 600 200" preserveAspectRatio="none" class="chart-svg">
+              <defs>
+                <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path class="chart-area" d="M0,180 C50,170 80,140 120,130 C160,120 180,100 220,85 C260,70 300,90 340,75 C380,60 420,40 460,50 C500,60 540,30 580,20 L600,20 L600,200 L0,200 Z" fill="url(#chartGrad)"/>
+              <path class="chart-line" d="M0,180 C50,170 80,140 120,130 C160,120 180,100 220,85 C260,70 300,90 340,75 C380,60 420,40 460,50 C500,60 540,30 580,20" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+                <circle class="chart-dot" cx="580" cy="20" r="5" fill="#a855f7"/>
+            </svg>
+          </div>
+          <div class="chart-labels">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Testimonial -->
+      <div class="hero-testimonial">
+        <div class="hero-testimonial-content">
+          <p>"Compound's AI uncovered $2.8M in hidden annual revenue we'd been missing – their predictive abandoned cart system alone boosted our bottom line by 31% in 90 days."</p>
+          <div class="hero-testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <strong>Jamie Rivera,</strong>
+              <span>CEO of Luxe Threads</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FEATURES STACKING CARDS ═══════════════════════ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Product Features</h2>
+        <p class="section-description">Compound is changing the game in the analytics world and traditional tools don't even come close.</p>
+      </div>
+      <div class="features-stack">
+        <!-- Card 1 -->
+        <div class="feature-card" data-index="0">
+          <div class="feature-card-inner">
+            <div class="feature-card-content">
+              <h3>Turn abandoned carts into instant revenue</h3>
+              <p>Compound's AI dissects abandonment patterns (device, payment errors, shipping hesitations) and triggers hyper-personalized recovery campaigns. Clients see 31% recovery rates by targeting root causes, not generic discounts.</p>
+              <a href="#pricing" class="btn btn-primary btn-sm">Get started <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="feature-card-visual">
+              <div class="feature-visual-cart">
+                <div class="cart-recovery-graphic">
+                  <div class="cart-icon-wrapper">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <circle cx="24" cy="24" r="24" fill="rgba(168,85,247,0.15)"/>
+                      <path d="M16 16H18L20 30H34L36 20H22" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                      <circle cx="22" cy="34" r="2" fill="#a855f7"/>
+                      <circle cx="32" cy="34" r="2" fill="#a855f7"/>
+                    </svg>
+                  </div>
+                  <div class="recovery-stats">
+                    <div class="stat-ring">
+                      <svg viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(168,85,247,0.15)" stroke-width="8"/>
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="#a855f7" stroke-width="8" stroke-dasharray="78 174" stroke-linecap="round" transform="rotate(-90 50 50)"/>
+                      </svg>
+                      <span class="ring-value">31%</span>
+                    </div>
+                    <span class="ring-label">Recovery Rate</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="feature-card" data-index="1">
+          <div class="feature-card-inner">
+            <div class="feature-card-content">
+              <h3>Identify hidden VIPs buying 3X more</h3>
+              <p>Real-time scoring detects high-velocity buyers through purchase cadence, social advocacy, and service interactions. Automatically enrolls them in margin-boosting bundles and concierge offers – Proven 22% CLV lift.</p>
+              <a href="#pricing" class="btn btn-primary btn-sm">Get started <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="feature-card-visual">
+              <div class="feature-visual-vip">
+                <div class="vip-score-card">
+                  <div class="vip-badge">VIP</div>
+                  <div class="vip-metrics">
+                    <div class="vip-metric"><span class="metric-label">CLV Lift</span><span class="metric-value">+22%</span></div>
+                    <div class="vip-metric"><span class="metric-label">Avg Order</span><span class="metric-value">$342</span></div>
+                    <div class="vip-metric"><span class="metric-label">Frequency</span><span class="metric-value">3.2x</span></div>
+                  </div>
+                  <div class="vip-bar-chart">
+                    <div class="vip-bar" style="height:40%"></div>
+                    <div class="vip-bar" style="height:55%"></div>
+                    <div class="vip-bar" style="height:70%"></div>
+                    <div class="vip-bar active" style="height:90%"></div>
+                    <div class="vip-bar" style="height:75%"></div>
+                    <div class="vip-bar" style="height:85%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="feature-card" data-index="2">
+          <div class="feature-card-inner">
+            <div class="feature-card-content">
+              <h3>Outprice competitors without sacrificing margins</h3>
+              <p>AI adjusts prices in real-time based on inventory turnover, competitor MAP violations, and customer sensitivity tiers. Clients achieve 14% margin lifts while maintaining brand price integrity.</p>
+              <a href="#pricing" class="btn btn-primary btn-sm">Get started <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+            <div class="feature-card-visual">
+              <div class="feature-visual-pricing">
+                <div class="pricing-optimizer">
+                  <div class="price-adjustment">
+                    <span class="price-old">$89.00</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M15 10L11 6M15 10L11 14" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span class="price-new">$94.50</span>
+                  </div>
+                  <div class="margin-lift">
+                    <span class="lift-value">+14%</span>
+                    <span class="lift-label">Margin Lift</span>
+                  </div>
+                  <div class="competitor-bars">
+                    <div class="comp-bar">
+                      <span class="comp-label">You</span>
+                      <div class="comp-fill you" style="width:78%"></div>
+                    </div>
+                    <div class="comp-bar">
+                      <span class="comp-label">Comp A</span>
+                      <div class="comp-fill" style="width:65%"></div>
+                    </div>
+                    <div class="comp-bar">
+                      <span class="comp-label">Comp B</span>
+                      <div class="comp-fill" style="width:50%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ COMPARISON ═══════════════════════ -->
+  <section class="comparison" id="comparison">
+    <div class="container">
+      <div class="section-header">
+        <h2>Traditional analytics tools don't cut it any more</h2>
+        <p class="section-description">Compound is changing the game in the analytics world and traditional tools don't even come close.</p>
+      </div>
+      <div class="comparison-grid">
+        <div class="comparison-col traditional">
+          <h5 class="comparison-label">Traditional Analytics Platforms</h5>
+          <ul class="comparison-list">
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Static reports with 24h+ delays</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Sampled data (10M event caps)</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Black box insights</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Manual cohort building</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Cookie-dependent tracking</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Rigid dashboards</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Bot-inflated engagement metrics</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> 8-hour data delays</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Cost spikes at scale</li>
+            <li><svg class="icon-x" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(239,68,68,0.15)"/><path d="M6 6L12 12M12 6L6 12" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/></svg> Fragmented data lakes</li>
+          </ul>
+        </div>
+        <div class="comparison-col compound">
+          <h5 class="comparison-label">Compound</h5>
+          <ul class="comparison-list">
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Real-time profit mapping</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Unlimited event processing</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Transparent AI reasoning</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Auto-optimized segments</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Privacy-first identity stitching</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Collaborative analytics playground</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> AI-powered bot filtering</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Live margin tracking</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Usage-based scaling</li>
+            <li><svg class="icon-check" width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="rgba(34,197,94,0.15)"/><path d="M5.5 9L8 11.5L12.5 6.5" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Unified data lakehouse</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ USE CASES ═══════════════════════ -->
+  <section class="use-cases" id="use-cases">
+    <div class="container">
+      <div class="section-header">
+        <h2>Unlock hidden profits in your eCommerce data</h2>
+        <p class="section-description">Turn customer insights into revenue-boosting actions with our powerful analytics suite.</p>
+      </div>
+      <div class="use-cases-tabs">
+        <button class="use-case-tab active" data-usecase="0">Cart Rescue</button>
+        <button class="use-case-tab" data-usecase="1">CLV Maximizer</button>
+        <button class="use-case-tab" data-usecase="2">Deadstock AI</button>
+        <button class="use-case-tab" data-usecase="3">Smart Pricing</button>
+      </div>
+      <div class="use-cases-content">
+        <div class="use-case-panel active" data-panel="0">
+          <div class="use-case-text">
+            <h3>Turn abandoned carts into instant revenue</h3>
+            <p>Compound's AI dissects abandonment patterns (device, payment errors, shipping hesitations) and triggers hyper-personalized recovery campaigns. Clients see 31% recovery rates by targeting root causes, not generic discounts.</p>
+          </div>
+          <div class="use-case-visual">
+            <div class="uc-dashboard-mock">
+              <div class="uc-stat-row">
+                <div class="uc-stat"><span class="uc-stat-val">2,847</span><span class="uc-stat-label">Carts Rescued</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">$184K</span><span class="uc-stat-label">Revenue Saved</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">31%</span><span class="uc-stat-label">Recovery Rate</span></div>
+              </div>
+              <div class="uc-mini-chart">
+                <div class="uc-bar" style="height:40%"></div>
+                <div class="uc-bar" style="height:55%"></div>
+                <div class="uc-bar" style="height:65%"></div>
+                <div class="uc-bar" style="height:50%"></div>
+                <div class="uc-bar" style="height:75%"></div>
+                <div class="uc-bar" style="height:85%"></div>
+                <div class="uc-bar active" style="height:95%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="use-case-panel" data-panel="1">
+          <div class="use-case-text">
+            <h3>Identify hidden VIPs buying 3X more</h3>
+            <p>Real-time scoring detects high-velocity buyers through purchase cadence, social advocacy, and service interactions. Automatically enrolls them in margin-boosting bundles and concierge offers – Proven 22% CLV lift.</p>
+          </div>
+          <div class="use-case-visual">
+            <div class="uc-dashboard-mock">
+              <div class="uc-stat-row">
+                <div class="uc-stat"><span class="uc-stat-val">1,243</span><span class="uc-stat-label">VIPs Found</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">+22%</span><span class="uc-stat-label">CLV Lift</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">3.2x</span><span class="uc-stat-label">More Purchases</span></div>
+              </div>
+              <div class="uc-mini-chart">
+                <div class="uc-bar" style="height:30%"></div>
+                <div class="uc-bar" style="height:45%"></div>
+                <div class="uc-bar" style="height:60%"></div>
+                <div class="uc-bar" style="height:72%"></div>
+                <div class="uc-bar" style="height:80%"></div>
+                <div class="uc-bar active" style="height:92%"></div>
+                <div class="uc-bar" style="height:88%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="use-case-panel" data-panel="2">
+          <div class="use-case-text">
+            <h3>Liquidate slow-movers before they tank margins</h3>
+            <p>Machine learning predicts dying products using social sentiment decay and competitor shifts, then prescribes liquidation tactics. Users cut write-offs by 19% via flash sales and tax-optimized donations.</p>
+          </div>
+          <div class="use-case-visual">
+            <div class="uc-dashboard-mock">
+              <div class="uc-stat-row">
+                <div class="uc-stat"><span class="uc-stat-val">342</span><span class="uc-stat-label">Items Flagged</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">-19%</span><span class="uc-stat-label">Write-offs</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">$92K</span><span class="uc-stat-label">Recovered</span></div>
+              </div>
+              <div class="uc-mini-chart">
+                <div class="uc-bar active" style="height:90%"></div>
+                <div class="uc-bar" style="height:80%"></div>
+                <div class="uc-bar" style="height:65%"></div>
+                <div class="uc-bar" style="height:50%"></div>
+                <div class="uc-bar" style="height:40%"></div>
+                <div class="uc-bar" style="height:30%"></div>
+                <div class="uc-bar" style="height:20%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="use-case-panel" data-panel="3">
+          <div class="use-case-text">
+            <h3>Outprice competitors without sacrificing margins</h3>
+            <p>AI adjusts prices in real-time based on inventory turnover, competitor MAP violations, and customer sensitivity tiers. Clients achieve 14% margin lifts while maintaining brand price integrity.</p>
+          </div>
+          <div class="use-case-visual">
+            <div class="uc-dashboard-mock">
+              <div class="uc-stat-row">
+                <div class="uc-stat"><span class="uc-stat-val">+14%</span><span class="uc-stat-label">Margin Lift</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">$2.1M</span><span class="uc-stat-label">Revenue Impact</span></div>
+                <div class="uc-stat"><span class="uc-stat-val">847</span><span class="uc-stat-label">Price Updates</span></div>
+              </div>
+              <div class="uc-mini-chart">
+                <div class="uc-bar" style="height:45%"></div>
+                <div class="uc-bar" style="height:50%"></div>
+                <div class="uc-bar" style="height:60%"></div>
+                <div class="uc-bar" style="height:68%"></div>
+                <div class="uc-bar" style="height:75%"></div>
+                <div class="uc-bar" style="height:82%"></div>
+                <div class="uc-bar active" style="height:96%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ WHY CUSTOMERS LOVE US ═══════════════════════ -->
+  <section class="why-us" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why our customers love us</h2>
+        <p class="section-description">It's not just about features. It's about making our customer's lives easier with the most intuitive analytics tool.</p>
+      </div>
+      <div class="why-us-grid">
+        <div class="why-card">
+          <span class="why-number">01.</span>
+          <h4>Real-time profit mapping</h4>
+          <p>Compound's AI continuously analyzes purchase patterns and inventory flow across all sales channels. This enables dynamic margin optimization that automatically adjusts to market shifts.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">02.</span>
+          <h4>Dynamic segmentation engine</h4>
+          <p>Self-optimizing clusters group customers by real-time behavior rather than static demographics. This reveals high-value segments like "Weekend Luxury Browsers."</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">03.</span>
+          <h4>Adaptive learning loops</h4>
+          <p>The system evolves alongside business needs through continuous feedback integration. Teams maintain control via customizable metrics and manual overrides.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">04.</span>
+          <h4>Predictive customer DNA</h4>
+          <p>Machine learning profiles individual buyer behavior to forecast lifetime value with 94% accuracy. These insights power retention strategies before churn risks emerge.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">05.</span>
+          <h4>Contextual personalization</h4>
+          <p>The contents and certain metadata associated with every document created or uploaded by a user is only visible to the user or shared collaborators.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-number">06.</span>
+          <h4>Collaborative intelligence</h4>
+          <p>Compound combines specialized AI modules into a unified decision engine. This holistic approach outperforms single-model systems by 28% in revenue impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ PRICING ═══════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Pricing</h2>
+        <p class="section-description">Incredibly powerful, yet simply affordable.</p>
+      </div>
+
+      <!-- Pricing Toggle -->
+      <div class="pricing-toggle-wrapper">
+        <span class="toggle-label" data-active="true">Monthly</span>
+        <button class="pricing-toggle" id="pricingToggle" aria-label="Toggle pricing period">
+          <span class="toggle-knob"></span>
+        </button>
+        <span class="toggle-label">Annual</span>
+      </div>
+
+      <div class="pricing-cards">
+        <!-- Free Plan -->
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="plan-badge">FREE PLAN</span>
+            <div class="plan-price">
+              <span class="price-amount">$0</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="plan-billing">Billed never. Free forever.</p>
+          </div>
+          <a href="#hero" class="btn btn-secondary btn-block">Get started</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Lead management system</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Email automation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Basic analytics dashboard</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customer support access</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customizable landing pages</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L12 8" stroke="#555" stroke-width="2" stroke-linecap="round" fill="none"/></svg> Multi user access</li>
+          </ul>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card featured">
+          <div class="pricing-card-header">
+            <span class="plan-badge pro">PRO PLAN</span>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="$19.99" data-annual="$15.99">$19.99</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="plan-billing" data-monthly="Billed monthly" data-annual="<s>$240</s> $192 billed yearly &middot; Save $48">Billed monthly</p>
+          </div>
+          <a href="#hero" class="btn btn-primary btn-block">Subscribe</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Lead management system</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Email automation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Basic analytics dashboard</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customer support access</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customizable landing pages</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Multi user access</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Enterprise SSO</li>
+          </ul>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <span class="plan-badge">ENTERPRISE PLAN</span>
+            <div class="plan-price">
+              <span class="price-amount" data-monthly="$49.99" data-annual="$39.99">$49.99</span>
+              <span class="price-period">/month</span>
+            </div>
+            <p class="plan-billing" data-monthly="Billed monthly" data-annual="<s>$600</s> $480 billed yearly &middot; Save $120">Billed monthly</p>
+          </div>
+          <a href="#hero" class="btn btn-secondary btn-block">Subscribe</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Lead management system</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Email automation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Basic analytics dashboard</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customer support access</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Customizable landing pages</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Multi user access</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 8L7 11L12 5" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg> Enterprise SSO</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ TESTIMONIALS ═══════════════════════ -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <h2>Customer Testimonials</h2>
+        <p class="section-description">See what our customers say about our product.</p>
+      </div>
+      <div class="testimonials-track-wrapper">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">MT</div>
+              <div><strong>Mark T.</strong><span>CEO @ Lifestyle Retail</span></div>
+            </div>
+            <p>"By identifying underperforming product categories and suggesting pricing optimizations, Compound helped us tap into $500K+ in annual recurring revenue. A game-changer for scaling!"</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">SL</div>
+              <div><strong>Sophia L.</strong><span>E-commerce Director</span></div>
+            </div>
+            <p>"Compound's AI-powered analytics uncovered cross-selling opportunities we never noticed, directly contributing to a 30% revenue boost last quarter. It's transformed how we approach customer data."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">RP</div>
+              <div><strong>Raj P.</strong><span>COO @ FashionHub</span></div>
+            </div>
+            <p>"The predictive insights from Compound's platform allowed us to pivot our inventory strategy, opening three new revenue streams in international markets. Our growth this year? Unmatched."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">ER</div>
+              <div><strong>Emily R.</strong><span>Marketing Lead</span></div>
+            </div>
+            <p>"Compound's real-time analytics spotted seasonal demand shifts early, letting us adjust campaigns and capture 22% more sales. Their AI tools are now core to our strategy."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">CM</div>
+              <div><strong>Carlos M.</strong><span>Founder @ Essentials</span></div>
+            </div>
+            <p>"We doubled our customer retention rate using Compound's segmentation insights, which revealed untapped upsell opportunities in our subscription model. Revenue soared!"</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">LK</div>
+              <div><strong>Lena K.</strong><span>Marketing @ HomeDecor</span></div>
+            </div>
+            <p>"In six months, Compound's AI-driven reports identified high-margin niches we'd overlooked. Result? A 20% YoY revenue jump and our best fiscal year yet."</p>
+          </div>
+          <!-- Duplicated for infinite scroll -->
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">MT</div>
+              <div><strong>Mark T.</strong><span>CEO @ Lifestyle Retail</span></div>
+            </div>
+            <p>"By identifying underperforming product categories and suggesting pricing optimizations, Compound helped us tap into $500K+ in annual recurring revenue. A game-changer for scaling!"</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">SL</div>
+              <div><strong>Sophia L.</strong><span>E-commerce Director</span></div>
+            </div>
+            <p>"Compound's AI-powered analytics uncovered cross-selling opportunities we never noticed, directly contributing to a 30% revenue boost last quarter. It's transformed how we approach customer data."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">RP</div>
+              <div><strong>Raj P.</strong><span>COO @ FashionHub</span></div>
+            </div>
+            <p>"The predictive insights from Compound's platform allowed us to pivot our inventory strategy, opening three new revenue streams in international markets. Our growth this year? Unmatched."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">ER</div>
+              <div><strong>Emily R.</strong><span>Marketing Lead</span></div>
+            </div>
+            <p>"Compound's real-time analytics spotted seasonal demand shifts early, letting us adjust campaigns and capture 22% more sales. Their AI tools are now core to our strategy."</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">CM</div>
+              <div><strong>Carlos M.</strong><span>Founder @ Essentials</span></div>
+            </div>
+            <p>"We doubled our customer retention rate using Compound's segmentation insights, which revealed untapped upsell opportunities in our subscription model. Revenue soared!"</p>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-author">
+              <div class="author-avatar-sm">LK</div>
+              <div><strong>Lena K.</strong><span>Marketing @ HomeDecor</span></div>
+            </div>
+            <p>"In six months, Compound's AI-driven reports identified high-margin niches we'd overlooked. Result? A 20% YoY revenue jump and our best fiscal year yet."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA BANNER ═══════════════════════ -->
+  <section class="cta-banner">
+    <div class="cta-bg-effects">
+      <div class="cta-glow cta-glow-1"></div>
+      <div class="cta-glow cta-glow-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content">
+        <span class="cta-badge">Framer: Beginner to Pro</span>
+        <h2>Go beyond the template. Master Framer in weeks.</h2>
+        <p>Go from a Framer beginner to a Pro in weeks with the most comprehensive course in the market.</p>
+        <a href="https://www.framerbeginnertopro.com/" class="btn btn-primary" target="_blank" rel="noopener">Learn more <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FAQ ═══════════════════════ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2>FAQs</h2>
+        <p class="section-description">Answers to some of the most frequently asked questions.<br>Have more questions? Reach out to our team via email - <a href="mailto:team@company.com">team@company.com</a></p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">01.</span>
+            <span>How current is my data?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>All dashboards update every 15 seconds using live data streams, eliminating the 24-48 hour delays of traditional platforms. You retain full access to raw, unsampled data for 36 months for compliance and trend analysis.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">02.</span>
+            <span>Does it work with Shopify/Klaviyo?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We offer one-click integrations with Shopify, Klaviyo, Recharge, and 85+ other tools. For custom stacks, our API documentation supports Python/JS SDKs with pre-built templates for common workflows.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">03.</span>
+            <span>How does pricing scale?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Unlike event-based pricing that penalizes growth, you pay 0.5% of tracked revenue (min $299/month). At $1M/month, you'd pay $5k – cheaper than Mixpanel's $14k+ plans at this scale.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">04.</span>
+            <span>What about GDPR/CCPA?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Data from EU users is processed in Frankfurt/Germany servers with automated PII redaction. We generate compliance reports for audits and never sell/share data.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">05.</span>
+            <span>How accurate are predictions?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Our LTV forecasts achieve 94% precision across 12-month horizons, verified by third-party audits. Models retrain weekly using your latest data to adapt to market changes.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">06.</span>
+            <span>How is this better than GA4?</span>
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8L10 13L15 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>We focus exclusively on eCommerce profit metrics GA4 ignores – real-time margin tracking, inventory-aware pricing, and cookieless buyer identity graphs. Clients see 19-37% faster insights.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <svg class="logo-icon" width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="6" fill="url(#logo-grad2)"/>
+              <path d="M8 14L12 10L16 14L12 18Z" fill="white" opacity="0.9"/>
+              <path d="M12 10L20 10L16 14Z" fill="white" opacity="0.7"/>
+              <path d="M16 14L20 18L12 18Z" fill="white" opacity="0.5"/>
+              <defs>
+                <linearGradient id="logo-grad2" x1="0" y1="0" x2="28" y2="28">
+                  <stop stop-color="#a855f7"/>
+                  <stop offset="1" stop-color="#6366f1"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span>Compound</span>
+          </a>
+          <p class="footer-tagline">AI-powered analytics for eCommerce</p>
+        </div>
+        <div class="footer-links">
+          <a href="#features">Features</a>
+          <a href="#use-cases">Use cases</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-credits">
+          <span class="footer-template">Template by</span>
+          <a href="https://www.firdavs.xyz/" target="_blank" rel="noopener"><strong>Firdavs Abdunazarov</strong></a>
+        </div>
+        <p class="footer-copy">Copyright &copy; Firaworks LLC. All rights reserved</p>
+        <div class="footer-legal">
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
